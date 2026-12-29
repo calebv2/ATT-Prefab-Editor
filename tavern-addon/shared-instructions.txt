@@ -1,4 +1,4 @@
-PREFABULATOR 1.0.24 — ALL-IN-ONE SHARED MODS
+PREFABULATOR 1.0.25 — ALL-IN-ONE SHARED MODS
 
 Use this package when the server and player share one game installation and
 Mods folder. It includes player mod 2.3.10, server core 1.6.7, and the add-on.

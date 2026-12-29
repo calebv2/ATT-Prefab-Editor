@@ -1,4 +1,4 @@
-PREFABULATOR 1.0.24 — SERVER MOD ONLY
+PREFABULATOR 1.0.25 — SERVER MOD ONLY
 
 This package contains PrefabEditorCore 1.6.7 for the dedicated game server.
 A server already running core 1.6.7 can keep its installed copy.

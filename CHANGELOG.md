@@ -1,3 +1,8 @@
+## 1.0.25 - Open on Tavern Launcher 1.8.6
+
+- Fix the Prefabulator window not opening on Tavern Launcher 1.8.6. The launcher now sets the disabled text colour on its own buttons, and setting it a second time stopped the window.
+- Only the launcher add-on changed. Player mod 2.3.10 and server core 1.6.7 are the same files as in 1.0.24.
+
 ## 1.0.24 - Flat-screen camera, typing and launcher update
 
 - Start the F1 editor camera above the local character in flat-screen mode. Opening it again reads the character's current location.

@@ -1,4 +1,4 @@
-PREFABULATOR 1.0.24 — PLAYER ADD-ON AND MOD
+PREFABULATOR 1.0.25 — PLAYER ADD-ON AND MOD
 
 Use this package when the player and server have separate game folders.
 It includes the Tavern Launcher add-on and player mod 2.3.10. Ask the server

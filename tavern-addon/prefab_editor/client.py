@@ -32,10 +32,12 @@ def _label(parent, text='', fg=_SUBTLE, font=('Segoe UI', 10), **options):
 
 
 def _action(parent, label, command, style='normal'):
-    return _btn(parent, label, command, style, padx=13, pady=8,
-                font=('Segoe UI', 10, 'bold' if style == 'primary' else 'normal'),
-                disabledforeground=MUTED, highlightbackground=parent.cget('bg'),
-                highlightcolor=AMBER, highlightthickness=1)
+    button = _btn(parent, label, command, style, padx=13, pady=8,
+                  font=('Segoe UI', 10, 'bold' if style == 'primary' else 'normal'))
+    # Set afterwards: newer launchers already pass some of these options in _btn.
+    button.configure(disabledforeground=MUTED, highlightbackground=parent.cget('bg'),
+                     highlightcolor=AMBER, highlightthickness=1)
+    return button
 
 
 def _card(parent, title):
